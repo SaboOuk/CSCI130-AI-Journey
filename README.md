@@ -15,4 +15,4 @@ A simple Python program that demonstrates basic AI agent concepts from Chapter 2
 ### What I Learned
 I learned how to install python on to my computer. I also learned how to write basic python code. I am learning how to use Github and repositories.
 ### Challenges
-I had challenges uploading the files to the repository because it said login failed even though, it logged in correctly. 
+I had challenges uploading the files to the repository because it said login failed even though, it logged in correctly. I had to push the files instead with the terminal.
