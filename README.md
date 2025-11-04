@@ -13,6 +13,6 @@ A simple Python program that demonstrates basic AI agent concepts from Chapter 2
 2. Run: `python hello_ai.py`
 3. Follow the prompts
 ### What I Learned
-[Write 2-3 sentences about what you learned this week]
+I learned how to install python on to my computer. I also learned how to write basic python code. I am learning how to use Github and repositories.
 ### Challenges
-[Write 1-2 sentences about any challenges you faced]
+I had challenges uploading the files to the repository because it said login failed even though, it logged in correctly. 
